@@ -89,7 +89,7 @@ AnimationClip:
   - time: 0.41666666
     functionName: SfxAnimEvent
     data: 
-    objectReferenceParameter: {fileID: 8300000, guid: 50995ba14fa670147aacad955879b554, type: 3}
+    objectReferenceParameter: {fileID: 8300000, guid: 2f6f66c21abfd934dbbd650b7b5bb50e, type: 3}
     floatParameter: 0
     intParameter: 0
     messageOptions: 0

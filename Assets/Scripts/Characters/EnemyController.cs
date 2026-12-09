@@ -1,5 +1,6 @@
 using System;
 using UnityEngine;
+using Adventure.Tools;
 
 public class EnemyController : BaseCharacterController, IRoomObject
 {

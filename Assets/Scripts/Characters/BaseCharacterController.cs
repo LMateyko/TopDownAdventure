@@ -3,6 +3,7 @@ using System.Collections;
 using Unity.Cinemachine;
 using UnityEngine;
 using UnityEngine.Events;
+using Adventure.Tools;
 
 public class BaseCharacterController : MonoBehaviour, IDamageable, IDamager
 {
